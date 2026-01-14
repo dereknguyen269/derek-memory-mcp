@@ -1,6 +1,6 @@
 {
   "name": "derek-memory-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "D.E.R.E.K Memory MCP Server - Share AI specs via Model Context Protocol",
   "type": "module",
   "bin": {

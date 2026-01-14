@@ -1,31 +1,70 @@
 # D.E.R.E.K Memory MCP Server
 
+[![npm version](https://img.shields.io/npm/v/derek-memory-mcp.svg)](https://www.npmjs.com/package/derek-memory-mcp)
+[![npm downloads](https://img.shields.io/npm/dm/derek-memory-mcp.svg)](https://www.npmjs.com/package/derek-memory-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 **Share AI project specifications via Model Context Protocol**
 
 A simple MCP server that exposes your project's `.kiro` memory files (requirements, design docs, tasks) as resources for AI assistants, with tools to generate and serve beautiful HTML documentation.
 
 ---
 
-## ✨ Quick Setup
+## 📦 Installation
 
-### MCP Configuration
+### Option 1: Using npx (Recommended)
 
-Add to your AI IDE's MCP config:
+No installation needed! Just add to your MCP config:
+
+```json
+{
+  "mcpServers": {
+    "derek-memory": {
+      "command": "npx",
+      "args": ["-y", "derek-memory-mcp"]
+    }
+  }
+}
+```
+
+### Option 2: Global Installation
+
+```bash
+npm install -g derek-memory-mcp
+```
+
+Then configure:
+
+```json
+{
+  "mcpServers": {
+    "derek-memory": {
+      "command": "derek-memory-mcp"
+    }
+  }
+}
+```
+
+### Option 3: Local Development
+
+Clone and use the local script:
 
 ```json
 {
   "mcpServers": {
     "derek-memory": {
       "command": "node",
-      "args": [
-        "/absolute/path/to/mcp/derek-memory-mcp-node/index.js"
-      ]
+      "args": ["/absolute/path/to/derek-memory-mcp-node/index.js"]
     }
   }
 }
 ```
 
-**That's it!** The server auto-detects your `.kiro` folder.
+---
+
+## ✨ Quick Setup
+
+**That's it!** The server auto-detects your `.kiro` folder in your current project.
 
 ---
 
@@ -156,27 +195,11 @@ Generated HTML includes:
 
 ---
 
-## 📦 Publishing to npm (Optional)
+## 🔗 Links
 
-To make it available via `npx`:
-
-1. Update `package.json` with your npm username
-2. Publish:
-   ```bash
-   npm login
-   npm publish --access public
-   ```
-3. Users can then use:
-   ```json
-   {
-     "mcpServers": {
-       "derek-memory": {
-         "command": "npx",
-         "args": ["-y", "@yourusername/derek-memory-mcp"]
-       }
-     }
-   }
-   ```
+- **npm Package**: https://www.npmjs.com/package/derek-memory-mcp
+- **GitHub Repository**: https://github.com/dereknguyen269/derek-memory-mcp
+- **Issues**: https://github.com/dereknguyen269/derek-memory-mcp/issues
 
 ---
 
