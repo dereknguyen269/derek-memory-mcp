@@ -1,5 +1,5 @@
 {
-  "name": "@yourusername/derek-memory-mcp",
+  "name": "derek-memory-mcp",
   "version": "1.0.0",
   "description": "D.E.R.E.K Memory MCP Server - Share AI specs via Model Context Protocol",
   "type": "module",
@@ -26,6 +26,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/yourrepo.git"
+    "url": "git+https://github.com/dereknguyen269/derek-memory-mcp.git"
+  },
+  "homepage": "https://github.com/dereknguyen269/derek-memory-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/dereknguyen269/derek-memory-mcp/issues"
   }
 }
